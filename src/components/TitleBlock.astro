@@ -12,7 +12,7 @@ const e = config.event;
     <h1>{config.programme.title}</h1>
     <p class="subtitle">
       <strong>{fmtDate(e.date)}</strong> &middot; <Placeholder text={e.venue} /> &middot; {fmt12(e.startTime).replace(':00', '')} to {fmt12(e.endTime).replace(':00', '')}
-      <br />{config.programme.subtitle}, hosted by {config.institution.name}{config.institution.department && <>, {config.institution.department}</>}
+      <br />{config.programme.subtitle},  {config.institution.name}{config.institution.department && <>, {config.institution.department}</>}
     </p>
     {config.institution.logos.length > 0 && (
       <div class="logos">

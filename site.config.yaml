@@ -14,7 +14,7 @@ programme:
   description: "Learning portal for the one-day Faculty Development Programme on applied generative AI: schedule, curriculum, practical activities, resources and courses."
 
 institution:
-  name: "KGiSL Educational Institutions"
+  name: "GenAI Horizontal"
   department: "School of Innovation"
   url: "https://example.edu"          # [REPLACE] institution website
   # Logos are shown in the title block. Put files in public/logos/.
@@ -76,7 +76,7 @@ site:
   qrUrl: ""                                # optional: short URL to encode in the QR (defaults to site url + base)
   shortUrlLabel: ""                        # optional: text shown under the poster QR, e.g. "bit.ly/fdp-genai"
 
-footer: "Organised by KGiSL Educational Institutions, School of Innovation."
+footer: "Organised by GenAI Horizontal, School of Innovation."
 
 # Turn whole sections on or off. Off sections disappear from the top bar and home page.
 sections:
