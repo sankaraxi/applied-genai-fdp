@@ -72,7 +72,7 @@ progress:
 
 site:
   url: "https://your-username.github.io"   # [REPLACE] used for QR code, sitemap, Open Graph
-  base: "/fdp-portal"                      # "/" for a custom domain or Netlify; "/repo-name" on GitHub Pages
+  base: "/"                      # "/" for a custom domain or Netlify; "/repo-name" on GitHub Pages
   qrUrl: ""                                # optional: short URL to encode in the QR (defaults to site url + base)
   shortUrlLabel: ""                        # optional: text shown under the poster QR, e.g. "bit.ly/fdp-genai"
 
