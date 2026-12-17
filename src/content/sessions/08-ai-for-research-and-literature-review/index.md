@@ -26,14 +26,15 @@ An overview of the AI and reference tools available for finding, reading and ana
 #### Detailed guides (see below)
 
 | Tool | Best for |
-|---|---|---|
-| [**SciSpace**](scispace/) | Chat with one paper, explain highlighted text, literature search | 
-| [**NotebookLM**](notebooklm/) | Working across many sources, cited answers, Audio Overviews | 
+|---|---|
+| [**SciSpace**](scispace/) | Chat with one paper, explain highlighted text, literature search |
+| [**NotebookLM**](notebooklm/) | Working across many sources, cited answers, Audio Overviews |
 | [**Consensus**](consensus/) | Evidence-based answers to a research question, with a yes/no style meter |
-| [**Elicit**](elicit/) | Finding papers and extracting details into an evidence table | 
-| [**Rayyan**](rayyan/) | Screening references for systematic and scoping reviews | 
-| [**Julius AI**](julius-ai/) | Analyzing datasets with plain-language requests (stats and charts) | 
+| [**Elicit**](elicit/) | Finding papers and extracting details into an evidence table |
+| [**Rayyan**](rayyan/) | Screening references for systematic and scoping reviews |
+| [**Julius AI**](julius-ai/) | Analyzing datasets with plain-language requests (stats and charts) |
 | [**Semantic Scholar**](semantic-scholar/) | Free paper search with TLDR summaries and citation context |
+
 #### Other tools worth knowing
 
 | Tool | Category | What it does |
