@@ -14,11 +14,6 @@ const label = config.site.shortUrlLabel || qrTarget.replace(/^https?:\/\//, '');
     <div set:html={svg} />
     <p class="lead">Scan for schedule, notes and resources</p>
     <p class="shorturl">{label}</p>
-    <p class="ui small no-print">
-      <a href={url('/qr.svg')} download="fdp-qr.svg">Download SVG</a> &middot;
-      <a href={url('/qr.png')} download="fdp-qr.png">Download PNG</a> &middot;
-      <button type="button" class="btn-plain" onclick="window.print()">Print (A4)</button>
-    </p>
   </div>
   <style is:global>@page { size: A4; margin: 15mm; } @media print { .poster svg { width: 14cm; } .poster h1 { font-size: 26pt; } .shorturl { font-size: 18pt; } }</style>
 </Base>
