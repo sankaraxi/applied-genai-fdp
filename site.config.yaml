@@ -16,7 +16,7 @@ programme:
 institution:
   name: "GenAI Horizontal"
   department: "School of Innovation"
-  url: "https://example.edu"          # [REPLACE] institution website
+  url: "https://www.kgkite.ac.in"          # [REPLACE] institution website
   # Logos are shown in the title block. Put files in public/logos/.
   logos:
     - src: "logos/KiTE.png"
@@ -33,7 +33,7 @@ event:
   startTime: "08:30"                  # 24-hour
   endTime: "16:30"
   timezone: "Asia/Kolkata"
-  venue: "IT Tower 1, 5th Floor, Wing A"
+  venue: "Seminar Hall, IT Tower 1, 5th Floor, Wing A"
   venueAddress: ""
   mapUrl: ""                          # [REPLACE] a Google Maps link; leave empty to hide
   audience: "Faculty from KiTE engineering departments"
@@ -71,7 +71,7 @@ progress:
   enabled: true     # false hides every progress control
 
 site:
-  url: "https://your-username.github.io"   # [REPLACE] used for QR code, sitemap, Open Graph
+  url: "https://applied-genai.vercel.app"   # [REPLACE] used for QR code, sitemap, Open Graph
   base: "/"                      # "/" for a custom domain or Netlify; "/repo-name" on GitHub Pages
   qrUrl: ""                                # optional: short URL to encode in the QR (defaults to site url + base)
   shortUrlLabel: ""                        # optional: text shown under the poster QR, e.g. "bit.ly/fdp-genai"
