@@ -65,3 +65,8 @@ Q: [sample question]  A: [sample answer in your style]
 ## Quick practice (5 minutes)
 
 Rewrite a messy 10-line prompt of your own into the five labelled blocks above. Remove one line that is not needed.
+
+
+## Tool guide: Zapier
+
+See the [Zapier guide](zapier/) for a no-code automation tool that moves information between apps, with setup steps, key terms and a worked example that turns a request into a quiz.
